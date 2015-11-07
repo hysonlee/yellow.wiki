@@ -1,31 +1,31 @@
-#### Language
+#### 语言
 
 * [Deutsch](https://github.com/datenstrom/yellow/wiki/Home-de)
-* [English](https://github.com/datenstrom/yellow/wiki)
+* [English](Home)
 * [Français](https://github.com/datenstrom/yellow/wiki/Home-fr)
 * [简体中文](Home-cn)
 
-#### Documentation
+#### 文档
 
-* [Adding content](Adding-content)
-* [Adding media](Adding-media)
-* [Changing settings](Changing-settings)
+* [新增内容](Adding-content-cn)
+* [添加媒体](Adding-media-cn)
+* [更改设置](Changing-settings-cn)
 
-#### Tutorials
+#### 教程
 
-* [How to make a website](How-to-make-a-website)
-* [How to make a blog](How-to-make-a-blog)
-* [How to make a wiki](How-to-make-a-wiki)
-* [How to add a user account](How-to-add-a-user-account)
+* [如何搭建网站](How-to-make-a-website-cn)
+* [如何搭建博客](How-to-make-a-blog-cn)
+* [如何搭建Wiki](How-to-make-a-wiki-cn)
+* [如何添加用户账号](How-to-add-a-user-account-cn)
 
-#### Configurations
+#### 配置
 
-* [Language configuration](Language-configuration)
-* [Security configuration](Security-configuration)
-* [Web server configuration](Web-server-configuration)
+* [语言配置](Language-configuration-cn)
+* [安全配置](Security-configuration-cn)
+* [Web服务器配置](Web-server-configuration-cn)
 
-#### Developers
+#### 开发者
 
-* [Yellow community](Yellow-community)
-* [Yellow customisation](Yellow-customisation)
-* [Yellow API](Yellow-API)
+* [Yellow社区](Yellow-community-cn)
+* [Yellow定制化](Yellow-customisation-cn)
+* [开发者API](Yellow-API-cn)
