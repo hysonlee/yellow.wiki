@@ -2,7 +2,7 @@
 
 所有媒体文件都放在`media`文件夹内，你可以在这里存放图片和其他文件。
 
-[iqiniu yellow/images/media-screenshot.png all.m "截图"]
+![截图](images/content-screenshot.png)
 
 其中`downloads`文件夹存放供下载的文件，`images`文件夹存放图片，对小站而言所有图片放`images`内即可，大站或图片较多可以用多层文件夹。`media`内的所有文件夹和所有文件都可以在你网站访问，你可以创建和自行管理更多的文件（夹）。
 
