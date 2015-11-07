@@ -37,4 +37,4 @@ Yellow [安装包](https://github.com/datenstrom/yellow/)自带两个页面。�
     * item two
     * item three
 
-[Next: 添加媒体 →](Adding-media)
+[下一页：添加媒体 →](Adding-media-cn)
