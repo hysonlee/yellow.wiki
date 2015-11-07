@@ -1,3 +1,5 @@
+#Yellow文档
+
 [![点击访问Yellow官网](/hysonlee/yellow/wiki/images/yellow.jpg)](http://datenstrom.se/yellow)
 
 Yellow，为个性化建站而生。[访问官网](http://datenstrom.se/yellow)。
