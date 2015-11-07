@@ -2,7 +2,7 @@
 
 [![点击访问Yellow官网](/hysonlee/yellow/wiki/images/yellow.jpg)](http://datenstrom.se/yellow)
 
-Yellow，为个性化建站而生。[访问官网](http://datenstrom.se/yellow)。
+Yellow 为个性化建站而生。[访问官网](http://datenstrom.se/yellow)。
 
 ## 入门
 
@@ -27,6 +27,6 @@ Yellow，为个性化建站而生。[访问官网](http://datenstrom.se/yellow)�
 
 * [Yellow社区](Yellow-community-cn)
 * [Yellow定制化](Yellow-customisation-cn)
-* [Yellow API](Yellow-API-cn)
+* [开发者API](Yellow-API-cn)
 
-如果碰到有问题，可以通过[<i class="fa fa-github"></i>社区](https://github.com/datenstrom/yellow/wiki/Yellow-community)获得帮助。
+如果碰到有问题，可以通过[社区](https://github.com/datenstrom/yellow/wiki/Yellow-community)获得帮助。
