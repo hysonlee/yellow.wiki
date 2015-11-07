@@ -1,9 +1,9 @@
 #### 语言
 
 * [Deutsch](https://github.com/datenstrom/yellow/wiki/Home-de)
-* [English](Home)
+* [English](Home-en)
 * [Français](https://github.com/datenstrom/yellow/wiki/Home-fr)
-* [简体中文](Home-cn)
+* [简体中文](Home)
 
 #### 文档
 
