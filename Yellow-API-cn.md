@@ -406,4 +406,4 @@ YellowWebinterface 0.6.1
 `[debug server]`查看服务器配置相关信息  
 `[debug version]`查看软件版本信息  
 
-[下一页：Yellow文档 →](Home-cn)
+[下一页：Yellow文档 →](Home)
