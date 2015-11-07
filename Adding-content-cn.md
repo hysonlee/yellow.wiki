@@ -2,7 +2,7 @@
 
 所有内容都放在 `content` 文件夹内，你可以在这更新你的网站。
 
-[iqiniu yellow/images/content-screenshot.png all.m "截图"]
+![截图](images/content-screenshot.png)
 
 Yellow [安装包](https://github.com/datenstrom/yellow/)自带两个页面。这只是个开始的例子，你可以按你的意愿去修改。在`content`内的所有文件夹对网站都是有效的（可以访问），每个文件夹内有个`page.txt`文本文件或`文件夹名.txt`，你可以添加更多的文本文件。基本上在文件管理器是什么样在你的网站上就是什么样。
 
